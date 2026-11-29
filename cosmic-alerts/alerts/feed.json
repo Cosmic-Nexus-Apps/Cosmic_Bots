@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:38:37.202Z",
+  "generatedAt": "2026-11-29T10:59:06.569Z",
   "transients": [
     {
       "name": "2026ajdg",
@@ -18,15 +18,6 @@
       "ra": 215.4336685,
       "dec": 47.3303433,
       "discoveryDate": "2026-11-21T12:24:58.003Z"
-    },
-    {
-      "name": "2026aivg",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 17.966,
-      "ra": 90.5635933333,
-      "dec": -54.7996222222,
-      "discoveryDate": "2026-11-08T05:52:29.856Z"
     },
     {
       "name": "2026aksh",
@@ -200,15 +191,6 @@
       "discoveryDate": "2026-11-10T13:46:44.832Z"
     },
     {
-      "name": "2026aitx",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.567,
-      "ra": 69.1626575,
-      "dec": -53.2470075,
-      "discoveryDate": "2026-11-08T04:24:30.816Z"
-    },
-    {
       "name": "2026akoj",
       "namePrefix": "SN",
       "type": "SN Ia",
@@ -297,6 +279,15 @@
       "ra": 209.1055332,
       "dec": -0.249334,
       "discoveryDate": "2026-11-24T13:26:09.001Z"
+    },
+    {
+      "name": "2026alae",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 17.5,
+      "ra": 55.931542,
+      "dec": -41.096528,
+      "discoveryDate": "2026-11-29T06:49:12.288Z"
     },
     {
       "name": "2026aktv",
@@ -1469,15 +1460,6 @@
       "discoveryDate": "2026-11-09T13:09:19.002Z"
     },
     {
-      "name": "2026ajdt",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.297,
-      "ra": 19.5976833333,
-      "dec": -44.3811183333,
-      "discoveryDate": "2026-11-08T03:33:42.624Z"
-    },
-    {
       "name": "2026akaz",
       "namePrefix": "AT",
       "type": "",
@@ -1989,6 +1971,15 @@
       "ra": 124.831066364,
       "dec": 20.3441890909,
       "discoveryDate": "2026-11-17T03:36:43.200Z"
+    },
+    {
+      "name": "2026alad",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 19.6348,
+      "ra": 35.8388912,
+      "dec": -20.1366623,
+      "discoveryDate": "2026-11-27T05:33:05.996Z"
     },
     {
       "name": "2026ajch",
