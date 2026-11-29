@@ -34,17 +34,6 @@
     "128P"
   ],
   "tns": {
-    "2026aitv": {
-      "name": "2026aitv",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.1569,
-      "ra": 176.8187009,
-      "dec": -16.5968583,
-      "discoveryDate": "2026-11-08T13:05:27.000Z",
-      "updatedAt": "2026-11-08T16:09:25.000Z",
-      "topic": "alerts_transient"
-    },
     "2026ajcw": {
       "name": "2026ajcw",
       "namePrefix": "AT",
@@ -463,17 +452,6 @@
       "updatedAt": "2026-11-13T09:54:57.000Z",
       "topic": "alerts_transient"
     },
-    "2026ajjz": {
-      "name": "2026ajjz",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.378,
-      "ra": 164.59987790406,
-      "dec": 17.220824564651,
-      "discoveryDate": "2026-11-08T15:02:11.328Z",
-      "updatedAt": "2026-11-16T21:44:57.000Z",
-      "topic": "alerts_transient"
-    },
     "2026ajjv": {
       "name": "2026ajjv",
       "namePrefix": "AT",
@@ -615,17 +593,6 @@
       "dec": 62.02955875,
       "discoveryDate": "2026-11-13T05:26:39.840Z",
       "updatedAt": "2026-11-14T12:22:56.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026aiuu": {
-      "name": "2026aiuu",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.3973,
-      "ra": 198.31775,
-      "dec": 9.508553,
-      "discoveryDate": "2026-11-08T13:08:55.000Z",
-      "updatedAt": "2026-11-15T14:54:56.000Z",
       "topic": "alerts_transient"
     },
     "2026ajxb": {
@@ -1618,17 +1585,6 @@
       "updatedAt": "2026-11-21T14:53:24.000Z",
       "topic": "alerts_transient"
     },
-    "2026akjp": {
-      "name": "2026akjp",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.823,
-      "ra": 181.052576,
-      "dec": 68.9023678,
-      "discoveryDate": "2026-11-08T11:54:19.998Z",
-      "updatedAt": "2026-11-21T11:47:08.000Z",
-      "topic": "alerts_transient"
-    },
     "2026akjn": {
       "name": "2026akjn",
       "namePrefix": "AT",
@@ -2089,17 +2045,6 @@
       "dec": -3.2134673,
       "discoveryDate": "2026-11-22T06:11:30.336Z",
       "updatedAt": "2026-11-26T13:45:30.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026aivd": {
-      "name": "2026aivd",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.725,
-      "ra": 153.6206083,
-      "dec": -1.2318113,
-      "discoveryDate": "2026-11-08T14:00:40.320Z",
-      "updatedAt": "2026-11-26T13:44:48.000Z",
       "topic": "alerts_transient"
     },
     "2026aktw": {
