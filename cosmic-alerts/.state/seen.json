@@ -826,17 +826,6 @@
       "updatedAt": "2026-11-27T13:04:53.000Z",
       "topic": "alerts_transient"
     },
-    "2026ajye": {
-      "name": "2026ajye",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.67,
-      "ra": 84.983917,
-      "dec": 9.218778,
-      "discoveryDate": "2026-11-08T22:32:41.568Z",
-      "updatedAt": "2026-11-16T09:50:29.000Z",
-      "topic": "alerts_transient"
-    },
     "2026ajyd": {
       "name": "2026ajyd",
       "namePrefix": "AT",
