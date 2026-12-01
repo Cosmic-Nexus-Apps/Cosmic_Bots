@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:17:19.504Z",
+  "generatedAt": "2026-12-01T11:55:39.292Z",
   "transients": [
     {
       "name": "2026akoc",
@@ -162,15 +162,6 @@
       "ra": 130.20993338462,
       "dec": -5.2283526,
       "discoveryDate": "2026-11-14T05:37:39.072Z"
-    },
-    {
-      "name": "2026ajdq",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.1872,
-      "ra": 14.7520682,
-      "dec": -21.7878802,
-      "discoveryDate": "2026-11-10T06:02:28.996Z"
     },
     {
       "name": "2026akfr",
@@ -1046,15 +1037,6 @@
       "discoveryDate": "2026-11-13T06:16:51.744Z"
     },
     {
-      "name": "2026ajdw",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.862,
-      "ra": 73.1135442857,
-      "dec": -56.0056928571,
-      "discoveryDate": "2026-11-10T01:33:59.328Z"
-    },
-    {
       "name": "2026alby",
       "namePrefix": "AT",
       "type": "",
@@ -1332,15 +1314,6 @@
       "ra": 158.924824615,
       "dec": 27.9934838462,
       "discoveryDate": "2026-11-14T14:06:01.728Z"
-    },
-    {
-      "name": "2026ajdv",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.145,
-      "ra": 109.75894,
-      "dec": 52.87991125,
-      "discoveryDate": "2026-11-10T02:25:37.632Z"
     },
     {
       "name": "2026ajrc",
@@ -1809,15 +1782,6 @@
       "ra": 43.0099988,
       "dec": 40.7568823,
       "discoveryDate": "2026-11-16T09:20:01.824Z"
-    },
-    {
-      "name": "2026ajbn",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.4461,
-      "ra": 152.7381405,
-      "dec": 21.9310431,
-      "discoveryDate": "2026-11-10T11:53:05.997Z"
     },
     {
       "name": "2026akhf",
