@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:11:57.670Z",
+  "generatedAt": "2026-12-04T17:06:49.568Z",
   "transients": [
     {
       "name": "2026aktu",
@@ -315,15 +315,6 @@
       "ra": 199.209875,
       "dec": -72.196917,
       "discoveryDate": "2026-11-24T23:58:20.640Z"
-    },
-    {
-      "name": "2026ajot",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 15.7,
-      "ra": 346.3205,
-      "dec": 5.171778,
-      "discoveryDate": "2026-11-13T14:32:14.208Z"
     },
     {
       "name": "2026akvi",
@@ -1026,15 +1017,6 @@
       "ra": 82.1067642857,
       "dec": -28.5870442857,
       "discoveryDate": "2026-11-19T11:22:57.792Z"
-    },
-    {
-      "name": "2026ajrr",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.023,
-      "ra": 68.05701625,
-      "dec": -29.0183725,
-      "discoveryDate": "2026-11-13T10:35:15.360Z"
     },
     {
       "name": "2026aktw",
