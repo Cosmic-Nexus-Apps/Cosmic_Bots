@@ -34,20 +34,10 @@
     "128P",
     "512P",
     "2026 P1",
-    "2026 M5"
+    "2026 M5",
+    "2026 B3"
   ],
   "tns": {
-    "2026ajxb": {
-      "name": "2026ajxb",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.253,
-      "ra": 7.70943,
-      "dec": 28.3561,
-      "discoveryDate": "2026-11-14T22:15:14.400Z",
-      "updatedAt": "2026-11-15T13:43:13.000Z",
-      "topic": "alerts_transient"
-    },
     "2026ajxa": {
       "name": "2026ajxa",
       "namePrefix": "AT",
@@ -365,17 +355,6 @@
       "dec": -3.00063692308,
       "discoveryDate": "2026-11-20T00:06:33.120Z",
       "updatedAt": "2026-11-20T13:35:55.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026akim": {
-      "name": "2026akim",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.94,
-      "ra": 166.86675,
-      "dec": 44.173,
-      "discoveryDate": "2026-11-14T21:40:19.200Z",
-      "updatedAt": "2026-11-20T12:46:22.000Z",
       "topic": "alerts_transient"
     },
     "2026akhu": {
