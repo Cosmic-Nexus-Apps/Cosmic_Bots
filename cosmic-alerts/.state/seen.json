@@ -38,17 +38,6 @@
     "2026 B3"
   ],
   "tns": {
-    "2026ajxi": {
-      "name": "2026ajxi",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.42,
-      "ra": 95.883935,
-      "dec": -51.116864,
-      "discoveryDate": "2026-11-15T16:15:09.216Z",
-      "updatedAt": "2026-11-15T18:51:27.000Z",
-      "topic": "alerts_transient"
-    },
     "2026akba": {
       "name": "2026akba",
       "namePrefix": "AT",
@@ -103,28 +92,6 @@
       "discoveryDate": "2026-11-16T06:07:10.272Z",
       "updatedAt": "2026-11-27T13:04:39.000Z",
       "topic": "alerts_transient"
-    },
-    "2026ajxw": {
-      "name": "2026ajxw",
-      "namePrefix": "SN",
-      "type": "SN II",
-      "magnitude": 18.216,
-      "ra": 179.6954478,
-      "dec": 42.6003439,
-      "discoveryDate": "2026-11-15T15:10:28.128Z",
-      "updatedAt": "2026-11-29T09:46:37.000Z",
-      "topic": "alerts_supernova"
-    },
-    "2026ajxs": {
-      "name": "2026ajxs",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.032,
-      "ra": 175.9848882,
-      "dec": 42.8552953,
-      "discoveryDate": "2026-11-15T15:07:51.744Z",
-      "updatedAt": "2026-11-28T18:21:11.000Z",
-      "topic": "alerts_supernova"
     },
     "2026akbi": {
       "name": "2026akbi",
@@ -2038,17 +2005,6 @@
       "dec": -17.193959,
       "discoveryDate": "2026-11-29T09:58:14.016Z",
       "updatedAt": "2026-11-29T16:04:38.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alcf": {
-      "name": "2026alcf",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.67,
-      "ra": 66.498249,
-      "dec": 2.962139,
-      "discoveryDate": "2026-11-15T14:44:14.784Z",
-      "updatedAt": "2026-11-29T16:01:38.000Z",
       "topic": "alerts_transient"
     },
     "2026alce": {
