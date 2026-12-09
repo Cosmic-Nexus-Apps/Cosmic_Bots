@@ -39,28 +39,6 @@
     "2024 T5"
   ],
   "tns": {
-    "2026akfu": {
-      "name": "2026akfu",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.07,
-      "ra": 87.834375,
-      "dec": 30.21825,
-      "discoveryDate": "2026-11-18T18:07:42.240Z",
-      "updatedAt": "2026-11-19T11:13:54.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026akcy": {
-      "name": "2026akcy",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.552,
-      "ra": 138.51177987708,
-      "dec": 6.0987999870126,
-      "discoveryDate": "2026-11-18T11:33:08.000Z",
-      "updatedAt": "2026-12-07T13:36:25.000Z",
-      "topic": "alerts_supernova"
-    },
     "2026akiw": {
       "name": "2026akiw",
       "namePrefix": "AT",
@@ -81,17 +59,6 @@
       "dec": -3.00063692308,
       "discoveryDate": "2026-11-20T00:06:33.120Z",
       "updatedAt": "2026-11-20T13:35:55.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026akhs": {
-      "name": "2026akhs",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.032,
-      "ra": 314.231271111,
-      "dec": -38.4392844444,
-      "discoveryDate": "2026-11-18T18:21:53.280Z",
-      "updatedAt": "2026-11-20T10:45:02.000Z",
       "topic": "alerts_transient"
     },
     "2026akhr": {
@@ -842,17 +809,6 @@
       "updatedAt": "2026-11-27T13:22:33.000Z",
       "topic": "alerts_transient"
     },
-    "2026akwi": {
-      "name": "2026akwi",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.0177,
-      "ra": 198.4221236,
-      "dec": 7.5259345,
-      "discoveryDate": "2026-11-18T13:13:12.999Z",
-      "updatedAt": "2026-11-27T13:16:38.000Z",
-      "topic": "alerts_transient"
-    },
     "2026akml": {
       "name": "2026akml",
       "namePrefix": "AT",
@@ -1357,17 +1313,6 @@
       "dec": 42.2168693,
       "discoveryDate": "2026-11-26T12:16:24.000Z",
       "updatedAt": "2026-11-29T15:28:54.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alby": {
-      "name": "2026alby",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.8752,
-      "ra": 190.2520931,
-      "dec": -4.7263797,
-      "discoveryDate": "2026-11-18T13:11:41.000Z",
-      "updatedAt": "2026-11-29T15:27:19.000Z",
       "topic": "alerts_transient"
     },
     "2026albx": {
