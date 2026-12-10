@@ -61,17 +61,6 @@
       "updatedAt": "2026-11-20T13:35:55.000Z",
       "topic": "alerts_transient"
     },
-    "2026akhr": {
-      "name": "2026akhr",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.394,
-      "ra": 30.933565,
-      "dec": -16.59551,
-      "discoveryDate": "2026-11-19T07:51:43.776Z",
-      "updatedAt": "2026-11-20T10:39:55.000Z",
-      "topic": "alerts_transient"
-    },
     "2026akhq": {
       "name": "2026akhq",
       "namePrefix": "AT",
@@ -147,17 +136,6 @@
       "dec": 46.9562546,
       "discoveryDate": "2026-11-19T14:18:10.080Z",
       "updatedAt": "2026-11-28T10:29:47.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026akhe": {
-      "name": "2026akhe",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.265,
-      "ra": 172.362062857,
-      "dec": 23.8598514286,
-      "discoveryDate": "2026-11-19T04:59:34.656Z",
-      "updatedAt": "2026-11-20T10:26:02.000Z",
       "topic": "alerts_transient"
     },
     "2026akhc": {
