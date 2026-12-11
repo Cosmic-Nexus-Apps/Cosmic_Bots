@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:52:21.872Z",
+  "generatedAt": "2026-12-11T20:30:13.594Z",
   "transients": [
     {
       "name": "2026alzj",
@@ -1082,15 +1082,6 @@
       "discoveryDate": "2026-11-29T13:30:18.999Z"
     },
     {
-      "name": "2026akhk",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.809,
-      "ra": 169.887636,
-      "dec": -20.440576,
-      "discoveryDate": "2026-11-20T06:07:26.688Z"
-    },
-    {
       "name": "2026alis",
       "namePrefix": "AT",
       "type": "",
@@ -1640,15 +1631,6 @@
       "discoveryDate": "2026-12-05T17:00:09.216Z"
     },
     {
-      "name": "2026alme",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.22,
-      "ra": 179.504939,
-      "dec": 42.344912,
-      "discoveryDate": "2026-11-20T06:29:57.120Z"
-    },
-    {
       "name": "2026alvv",
       "namePrefix": "AT",
       "type": "",
@@ -1854,15 +1836,6 @@
       "ra": 358.9221742,
       "dec": 6.0884701,
       "discoveryDate": "2026-11-25T03:39:26.997Z"
-    },
-    {
-      "name": "2026akiw",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.34,
-      "ra": 164.8864309,
-      "dec": 18.0599893,
-      "discoveryDate": "2026-11-20T05:22:04.224Z"
     },
     {
       "name": "2026alvf",
@@ -2423,15 +2396,6 @@
       "discoveryDate": "2026-12-06T10:35:28.000Z"
     },
     {
-      "name": "2026akml",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.57,
-      "ra": 156.2116685,
-      "dec": -3.1303167,
-      "discoveryDate": "2026-11-20T05:36:33.408Z"
-    },
-    {
       "name": "2026akob",
       "namePrefix": "AT",
       "type": "",
@@ -2475,15 +2439,6 @@
       "ra": 176.5387018,
       "dec": 12.7640464,
       "discoveryDate": "2026-12-04T05:56:41.280Z"
-    },
-    {
-      "name": "2026akqt",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.59,
-      "ra": 143.9890189,
-      "dec": 11.0169056,
-      "discoveryDate": "2026-11-20T04:14:13.920Z"
     },
     {
       "name": "2026akuu",
