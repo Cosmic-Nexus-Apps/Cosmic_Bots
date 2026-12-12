@@ -5,20 +5,32 @@ import hashlib
 from datetime import datetime, timezone
 
 HISTORY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "published_history.json")
+HISTORY_BAK = HISTORY_FILE + ".bak"
 
 def load_history():
-    if not os.path.exists(HISTORY_FILE):
+    if not os.path.exists(HISTORY_FILE) and not os.path.exists(HISTORY_BAK):
         return {}
-    try:
-        with open(HISTORY_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return {}
+    # A killed job can leave a truncated file; the previous good copy is in .bak.
+    for path in (HISTORY_FILE, HISTORY_BAK):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, dict):
+                return data
+        except Exception:
+            continue
+    return {}
 
 def save_history(data):
+    tmp = HISTORY_FILE + ".tmp"
     try:
-        with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+        with open(tmp, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
+            f.flush()
+            os.fsync(f.fileno())
+        if os.path.exists(HISTORY_FILE):
+            os.replace(HISTORY_FILE, HISTORY_BAK)
+        os.replace(tmp, HISTORY_FILE)
     except Exception as e:
         print(f"[PERSISTENT HISTORY SAVE ERROR] {e}")
 
