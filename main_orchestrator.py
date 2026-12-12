@@ -190,6 +190,10 @@ def main():
             run_safe("Slot_09UTC_Meteor_Showers", events_bot.check_meteor_showers, eph)
         if hasattr(events_bot, 'check_supernovae_transients'):
             run_safe("Slot_09UTC_Supernovae_Transients", events_bot.check_supernovae_transients, eph)
+        # Record the gate key itself. Without this row, should_run_task() has no
+        # timestamp for the slot and runs the five modules again at 12, 14, 16
+        # and 18 UTC on the same day.
+        record_task_execution("Slot_09UTC_Astronomy_Events")
 
     # Slot 3 (12:00 UTC / 15:00 EEST): Daily Space Quiz (Strictly 1/day)
     if should_run_task("Slot_12UTC_Daily_Space_Quiz", target_utc_hour=12) and quiz_bot:
