@@ -50,17 +50,6 @@
       "updatedAt": "2026-11-27T13:33:33.000Z",
       "topic": "alerts_supernova"
     },
-    "2026akjh": {
-      "name": "2026akjh",
-      "namePrefix": "SN",
-      "type": "SN II",
-      "magnitude": 18.64,
-      "ra": 38.602048,
-      "dec": -4.483722,
-      "discoveryDate": "2026-11-20T21:41:23.136Z",
-      "updatedAt": "2026-11-26T09:47:31.000Z",
-      "topic": "alerts_supernova"
-    },
     "2026akof": {
       "name": "2026akof",
       "namePrefix": "AT",
@@ -841,17 +830,6 @@
       "discoveryDate": "2026-11-24T02:38:29.996Z",
       "updatedAt": "2026-11-27T05:29:27.000Z",
       "topic": "alerts_transient"
-    },
-    "2026akmx": {
-      "name": "2026akmx",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.2,
-      "ra": 1.0677432,
-      "dec": 50.7208371,
-      "discoveryDate": "2026-11-20T21:08:15.072Z",
-      "updatedAt": "2026-11-28T04:43:10.000Z",
-      "topic": "alerts_supernova"
     },
     "2026akup": {
       "name": "2026akup",
