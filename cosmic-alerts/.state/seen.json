@@ -50,17 +50,6 @@
       "updatedAt": "2026-12-06T13:55:16.000Z",
       "topic": "alerts_supernova"
     },
-    "2026akob": {
-      "name": "2026akob",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.5725,
-      "ra": 325.9013882,
-      "dec": -7.2540631,
-      "discoveryDate": "2026-11-23T02:53:05.997Z",
-      "updatedAt": "2026-11-23T22:16:18.000Z",
-      "topic": "alerts_transient"
-    },
     "2026aknr": {
       "name": "2026aknr",
       "namePrefix": "SN",
@@ -82,17 +71,6 @@
       "discoveryDate": "2026-11-23T09:24:52.992Z",
       "updatedAt": "2026-11-26T09:10:04.000Z",
       "topic": "alerts_supernova"
-    },
-    "2026akmw": {
-      "name": "2026akmw",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.65,
-      "ra": 356.0802108,
-      "dec": 25.761938,
-      "discoveryDate": "2026-11-22T19:50:55.392Z",
-      "updatedAt": "2026-11-23T10:01:50.000Z",
-      "topic": "alerts_transient"
     },
     "2026akqe": {
       "name": "2026akqe",
@@ -137,17 +115,6 @@
       "discoveryDate": "2026-11-24T04:45:03.744Z",
       "updatedAt": "2026-11-24T11:02:51.000Z",
       "topic": "alerts_transient"
-    },
-    "2026akoj": {
-      "name": "2026akoj",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.5843,
-      "ra": 5.8014403656562,
-      "dec": -7.1480759366787,
-      "discoveryDate": "2026-11-23T03:59:17.001Z",
-      "updatedAt": "2026-11-27T04:42:13.000Z",
-      "topic": "alerts_supernova"
     },
     "2026akue": {
       "name": "2026akue",
@@ -466,17 +433,6 @@
       "dec": -13.2856748,
       "discoveryDate": "2026-11-25T07:25:47.997Z",
       "updatedAt": "2026-11-30T19:59:05.000Z",
-      "topic": "alerts_supernova"
-    },
-    "2026akwj": {
-      "name": "2026akwj",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.0306,
-      "ra": 31.8090047,
-      "dec": -5.9661562,
-      "discoveryDate": "2026-11-23T04:04:03.996Z",
-      "updatedAt": "2026-11-30T20:07:16.000Z",
       "topic": "alerts_supernova"
     },
     "2026akvh": {
@@ -1038,17 +994,6 @@
       "dec": -34.512309,
       "discoveryDate": "2026-11-29T10:34:09.696Z",
       "updatedAt": "2026-11-29T11:39:29.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alay": {
-      "name": "2026alay",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.47,
-      "ra": 131.232125,
-      "dec": 43.825856,
-      "discoveryDate": "2026-11-22T19:12:00.000Z",
-      "updatedAt": "2026-11-29T11:04:39.000Z",
       "topic": "alerts_transient"
     },
     "2026alak": {

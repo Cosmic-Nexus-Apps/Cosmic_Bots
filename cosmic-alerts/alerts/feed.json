@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:27:02.859Z",
+  "generatedAt": "2026-12-14T06:39:38.138Z",
   "transients": [
     {
       "name": "2026alzj",
@@ -182,15 +182,6 @@
       "discoveryDate": "2026-12-04T03:10:28.128Z"
     },
     {
-      "name": "2026akwj",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.0306,
-      "ra": 31.8090047,
-      "dec": -5.9661562,
-      "discoveryDate": "2026-11-23T04:04:03.996Z"
-    },
-    {
       "name": "2026akvh",
       "namePrefix": "SN",
       "type": "SN Ia",
@@ -243,15 +234,6 @@
       "ra": 77.7365488,
       "dec": -13.2856748,
       "discoveryDate": "2026-11-25T07:25:47.997Z"
-    },
-    {
-      "name": "2026akoj",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.5843,
-      "ra": 5.8014403656562,
-      "dec": -7.1480759366787,
-      "discoveryDate": "2026-11-23T03:59:17.001Z"
     },
     {
       "name": "2026alfe",
@@ -659,15 +641,6 @@
       "discoveryDate": "2026-12-04T01:03:04.320Z"
     },
     {
-      "name": "2026alay",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.47,
-      "ra": 131.232125,
-      "dec": 43.825856,
-      "discoveryDate": "2026-11-22T19:12:00.000Z"
-    },
-    {
       "name": "2026alrd",
       "namePrefix": "AT",
       "type": "",
@@ -792,15 +765,6 @@
       "ra": 59.29214,
       "dec": -18.7776583333,
       "discoveryDate": "2026-12-05T15:22:16.608Z"
-    },
-    {
-      "name": "2026akmw",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.65,
-      "ra": 356.0802108,
-      "dec": 25.761938,
-      "discoveryDate": "2026-11-22T19:50:55.392Z"
     },
     {
       "name": "2026amlm",
@@ -2151,15 +2115,6 @@
       "ra": 149.265052,
       "dec": 12.5576224,
       "discoveryDate": "2026-12-06T10:35:28.000Z"
-    },
-    {
-      "name": "2026akob",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.5725,
-      "ra": 325.9013882,
-      "dec": -7.2540631,
-      "discoveryDate": "2026-11-23T02:53:05.997Z"
     },
     {
       "name": "2026amjb",
