@@ -40,39 +40,6 @@
     "2010 H4"
   ],
   "tns": {
-    "2026akqe": {
-      "name": "2026akqe",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 17.3424,
-      "ra": 209.1055332,
-      "dec": -0.249334,
-      "discoveryDate": "2026-11-24T13:26:09.001Z",
-      "updatedAt": "2026-11-24T21:57:10.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026akqd": {
-      "name": "2026akqd",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.7606,
-      "ra": 180.9986907,
-      "dec": 2.4372625,
-      "discoveryDate": "2026-11-24T13:09:49.000Z",
-      "updatedAt": "2026-11-24T21:57:09.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026akok": {
-      "name": "2026akok",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.38,
-      "ra": 276.911,
-      "dec": 41.0153733333,
-      "discoveryDate": "2026-11-24T04:45:03.744Z",
-      "updatedAt": "2026-11-24T11:02:51.000Z",
-      "topic": "alerts_transient"
-    },
     "2026akue": {
       "name": "2026akue",
       "namePrefix": "AT",
@@ -127,28 +94,6 @@
       "discoveryDate": "2026-11-26T13:21:56.998Z",
       "updatedAt": "2026-11-26T13:44:15.000Z",
       "topic": "alerts_transient"
-    },
-    "2026aktv": {
-      "name": "2026aktv",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 17.6023,
-      "ra": 198.6450546,
-      "dec": -14.8293743,
-      "discoveryDate": "2026-11-24T13:26:49.997Z",
-      "updatedAt": "2026-11-26T13:44:10.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026aktu": {
-      "name": "2026aktu",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 15.639,
-      "ra": 200.1661158,
-      "dec": -18.0330698,
-      "discoveryDate": "2026-11-24T13:26:49.997Z",
-      "updatedAt": "2026-12-02T08:55:41.000Z",
-      "topic": "alerts_supernova"
     },
     "2026aktt": {
       "name": "2026aktt",
@@ -986,17 +931,6 @@
       "updatedAt": "2026-11-29T05:45:18.000Z",
       "topic": "alerts_transient"
     },
-    "2026akzt": {
-      "name": "2026akzt",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.51,
-      "ra": 21.670904922141,
-      "dec": -13.882888371702,
-      "discoveryDate": "2026-11-24T07:51:12.672Z",
-      "updatedAt": "2026-11-29T01:11:46.000Z",
-      "topic": "alerts_transient"
-    },
     "2026alfp": {
       "name": "2026alfp",
       "namePrefix": "AT",
@@ -1442,10 +1376,10 @@
       "namePrefix": "AT",
       "type": "",
       "magnitude": 19.342,
-      "ra": 128.262293333,
-      "dec": -5.41039888889,
+      "ra": 128.26230482508,
+      "dec": -5.4103631098874,
       "discoveryDate": "2026-12-03T14:14:40.128Z",
-      "updatedAt": "2026-12-04T13:56:20.000Z",
+      "updatedAt": "2026-12-15T20:35:18.000Z",
       "topic": "alerts_transient"
     },
     "2026alvd": {
@@ -1590,17 +1524,6 @@
       "discoveryDate": "2026-12-06T17:34:20.352Z",
       "updatedAt": "2026-12-07T08:54:23.000Z",
       "topic": "alerts_transient"
-    },
-    "2026akqk": {
-      "name": "2026akqk",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.3825,
-      "ra": 13.816730738462,
-      "dec": -4.0108747538462,
-      "discoveryDate": "2026-11-24T05:49:10.004Z",
-      "updatedAt": "2026-12-07T08:32:05.000Z",
-      "topic": "alerts_supernova"
     },
     "2026amfu": {
       "name": "2026amfu",
@@ -1926,10 +1849,10 @@
       "namePrefix": "SN",
       "type": "SN Ia",
       "magnitude": 14.7,
-      "ra": 183.89546,
-      "dec": -35.62976,
+      "ra": 183.895742857,
+      "dec": -35.6296978571,
       "discoveryDate": "2026-12-05T01:26:24.000Z",
-      "updatedAt": "2026-12-06T08:39:11.000Z",
+      "updatedAt": "2026-12-15T18:07:15.000Z",
       "topic": "alerts_supernova"
     },
     "2026alfx": {
@@ -2638,14 +2561,14 @@
     },
     "2026alyg": {
       "name": "2026alyg",
-      "namePrefix": "AT",
-      "type": "",
+      "namePrefix": "SN",
+      "type": "SN Ia",
       "magnitude": 19.5381,
-      "ra": 156.414365,
-      "dec": 1.807663,
+      "ra": 156.41427423651,
+      "dec": 1.8076081796251,
       "discoveryDate": "2026-12-05T10:40:37.001Z",
-      "updatedAt": "2026-12-10T12:01:52.000Z",
-      "topic": "alerts_transient"
+      "updatedAt": "2026-12-15T20:35:54.000Z",
+      "topic": "alerts_supernova"
     },
     "2026amwb": {
       "name": "2026amwb",
@@ -2854,6 +2777,39 @@
       "dec": -71.965222,
       "discoveryDate": "2026-12-09T08:16:49.728Z",
       "updatedAt": "2026-12-13T22:06:11.000Z",
+      "topic": "alerts_transient"
+    },
+    "2026anmg": {
+      "name": "2026anmg",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 19.71,
+      "ra": 187.703242,
+      "dec": 31.193303,
+      "discoveryDate": "2026-12-02T06:28:15.168Z",
+      "updatedAt": "2026-12-15T18:20:23.000Z",
+      "topic": "alerts_transient"
+    },
+    "2026anie": {
+      "name": "2026anie",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 19.0529,
+      "ra": 51.5802355556,
+      "dec": -35.0962344444,
+      "discoveryDate": "2026-12-14T07:01:22.000Z",
+      "updatedAt": "2026-12-15T18:10:46.000Z",
+      "topic": "alerts_transient"
+    },
+    "2026anmd": {
+      "name": "2026anmd",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 18.73,
+      "ra": 202.6231225,
+      "dec": -33.05547375,
+      "discoveryDate": "2026-12-15T07:56:59.136Z",
+      "updatedAt": "2026-12-15T18:00:34.000Z",
       "topic": "alerts_transient"
     }
   },
@@ -4051,7 +4007,10 @@
     "2026amwk",
     "2026amso",
     "2026anjk",
-    "2026anjl"
+    "2026anjl",
+    "2026anmd",
+    "2026anie",
+    "2026anmg"
   ],
   "processedTnsFiles": [
     "full:20261028",
@@ -4203,6 +4162,9 @@
     "daily:20261214",
     "hourly:20261215T01",
     "hourly:20261215T00",
-    "hourly:20261214T23"
+    "hourly:20261214T23",
+    "hourly:20261215T21",
+    "hourly:20261215T20",
+    "hourly:20261215T19"
   ]
 }
