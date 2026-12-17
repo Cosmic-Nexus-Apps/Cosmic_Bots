@@ -62,17 +62,6 @@
       "updatedAt": "2026-11-28T17:09:30.000Z",
       "topic": "alerts_supernova"
     },
-    "2026akub": {
-      "name": "2026akub",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.8,
-      "ra": 181.53875,
-      "dec": -33.786028,
-      "discoveryDate": "2026-11-26T01:07:55.488Z",
-      "updatedAt": "2026-11-26T15:31:48.000Z",
-      "topic": "alerts_transient"
-    },
     "2026aktw": {
       "name": "2026aktw",
       "namePrefix": "AT",
@@ -150,17 +139,6 @@
       "updatedAt": "2026-12-06T19:14:00.000Z",
       "topic": "alerts_supernova"
     },
-    "2026aksh": {
-      "name": "2026aksh",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 17.979,
-      "ra": 75.7989611,
-      "dec": -16.0516867,
-      "discoveryDate": "2026-11-26T00:27:49.248Z",
-      "updatedAt": "2026-11-28T08:28:34.000Z",
-      "topic": "alerts_supernova"
-    },
     "2026aksg": {
       "name": "2026aksg",
       "namePrefix": "AT",
@@ -170,28 +148,6 @@
       "dec": -64.4398566667,
       "discoveryDate": "2026-11-26T03:17:23.712Z",
       "updatedAt": "2026-11-26T09:53:07.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026aksf": {
-      "name": "2026aksf",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.504,
-      "ra": 324.525683333,
-      "dec": -56.7614933333,
-      "discoveryDate": "2026-11-26T00:33:39.168Z",
-      "updatedAt": "2026-11-26T09:51:43.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026akse": {
-      "name": "2026akse",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.559,
-      "ra": 330.45811,
-      "dec": -45.0408916667,
-      "discoveryDate": "2026-11-26T00:34:56.928Z",
-      "updatedAt": "2026-11-26T09:50:06.000Z",
       "topic": "alerts_transient"
     },
     "2026akxf": {
@@ -1622,17 +1578,6 @@
       "dec": 37.7072285,
       "discoveryDate": "2026-11-27T11:17:48.998Z",
       "updatedAt": "2026-12-06T13:50:43.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alsm": {
-      "name": "2026alsm",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.23,
-      "ra": 0.425815,
-      "dec": 23.496229,
-      "discoveryDate": "2026-11-25T20:06:49.248Z",
-      "updatedAt": "2026-12-06T12:11:40.000Z",
       "topic": "alerts_transient"
     },
     "2026allu": {

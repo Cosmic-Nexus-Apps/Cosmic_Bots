@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:47:39.631Z",
+  "generatedAt": "2026-12-17T01:08:21.794Z",
   "transients": [
     {
       "name": "2026alzj",
@@ -45,15 +45,6 @@
       "ra": 162.2266587,
       "dec": 22.2679055,
       "discoveryDate": "2026-12-02T14:14:57.408Z"
-    },
-    {
-      "name": "2026aksh",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 17.979,
-      "ra": 75.7989611,
-      "dec": -16.0516867,
-      "discoveryDate": "2026-11-26T00:27:49.248Z"
     },
     {
       "name": "2026alof",
@@ -668,15 +659,6 @@
       "discoveryDate": "2026-11-26T04:18:40.032Z"
     },
     {
-      "name": "2026aksf",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.504,
-      "ra": 324.525683333,
-      "dec": -56.7614933333,
-      "discoveryDate": "2026-11-26T00:33:39.168Z"
-    },
-    {
       "name": "2026alzl",
       "namePrefix": "AT",
       "type": "",
@@ -684,15 +666,6 @@
       "ra": 327.865035,
       "dec": -12.892325,
       "discoveryDate": "2026-12-05T19:53:12.768Z"
-    },
-    {
-      "name": "2026akse",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.559,
-      "ra": 330.45811,
-      "dec": -45.0408916667,
-      "discoveryDate": "2026-11-26T00:34:56.928Z"
     },
     {
       "name": "2026anlv",
@@ -891,15 +864,6 @@
       "ra": 351.651583,
       "dec": -49.142667,
       "discoveryDate": "2026-12-02T03:17:04.704Z"
-    },
-    {
-      "name": "2026akub",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.8,
-      "ra": 181.53875,
-      "dec": -33.786028,
-      "discoveryDate": "2026-11-26T01:07:55.488Z"
     },
     {
       "name": "2026akzk",
@@ -1440,15 +1404,6 @@
       "ra": 67.059775,
       "dec": -37.881834,
       "discoveryDate": "2026-11-29T12:22:23.520Z"
-    },
-    {
-      "name": "2026alsm",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.23,
-      "ra": 0.425815,
-      "dec": 23.496229,
-      "discoveryDate": "2026-11-25T20:06:49.248Z"
     },
     {
       "name": "2026akza",
