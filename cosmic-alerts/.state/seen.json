@@ -106,17 +106,6 @@
       "updatedAt": "2026-11-27T11:01:31.000Z",
       "topic": "alerts_transient"
     },
-    "2026akvj": {
-      "name": "2026akvj",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.83,
-      "ra": 75.761696,
-      "dec": -45.941648,
-      "discoveryDate": "2026-11-26T22:19:32.736Z",
-      "updatedAt": "2026-11-27T10:59:51.000Z",
-      "topic": "alerts_transient"
-    },
     "2026akvg": {
       "name": "2026akvg",
       "namePrefix": "AT",
