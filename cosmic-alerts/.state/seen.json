@@ -2520,10 +2520,10 @@
       "namePrefix": "AT",
       "type": "",
       "magnitude": 19.54,
-      "ra": 156.719557,
-      "dec": -14.67137,
+      "ra": 156.7196285,
+      "dec": -14.6713317,
       "discoveryDate": "2026-12-17T17:19:14.016Z",
-      "updatedAt": "2026-12-17T22:24:00.000Z",
+      "updatedAt": "2026-12-18T15:08:01.000Z",
       "topic": "alerts_transient"
     },
     "2026amxx": {
@@ -3107,6 +3107,28 @@
       "dec": 29.294125,
       "discoveryDate": "2026-12-18T07:15:52.416Z",
       "updatedAt": "2026-12-18T10:37:00.000Z",
+      "topic": "alerts_transient"
+    },
+    "2026aobj": {
+      "name": "2026aobj",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 19.6503,
+      "ra": 187.36467,
+      "dec": 3.06492,
+      "discoveryDate": "2026-12-16T12:15:04.996Z",
+      "updatedAt": "2026-12-18T15:10:10.000Z",
+      "topic": "alerts_transient"
+    },
+    "2026aobi": {
+      "name": "2026aobi",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 18.9582,
+      "ra": 349.243821,
+      "dec": -17.731767,
+      "discoveryDate": "2026-12-18T02:03:11.001Z",
+      "updatedAt": "2026-12-18T15:08:05.000Z",
       "topic": "alerts_transient"
     }
   },
@@ -4393,7 +4415,9 @@
     "2026anrv",
     "2026anwn",
     "2026anxq",
-    "2026ansb"
+    "2026ansb",
+    "2026aobi",
+    "2026aobj"
   ],
   "processedTnsFiles": [
     "full:20261028",
@@ -4556,6 +4580,9 @@
     "daily:20261217",
     "hourly:20261218T13",
     "hourly:20261218T12",
-    "hourly:20261218T11"
+    "hourly:20261218T11",
+    "hourly:20261218T18",
+    "hourly:20261218T17",
+    "hourly:20261218T16"
   ]
 }
