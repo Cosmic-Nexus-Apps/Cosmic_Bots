@@ -62,17 +62,6 @@
       "updatedAt": "2026-11-27T19:26:56.000Z",
       "topic": "alerts_transient"
     },
-    "2026akwx": {
-      "name": "2026akwx",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.394,
-      "ra": 349.324213333,
-      "dec": -21.3694066667,
-      "discoveryDate": "2026-11-27T01:28:14.592Z",
-      "updatedAt": "2026-11-27T14:41:53.000Z",
-      "topic": "alerts_transient"
-    },
     "2026akww": {
       "name": "2026akww",
       "namePrefix": "AT",
@@ -115,17 +104,6 @@
       "dec": -38.0766916667,
       "discoveryDate": "2026-11-27T04:47:34.944Z",
       "updatedAt": "2026-11-27T10:25:41.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026akve": {
-      "name": "2026akve",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.064,
-      "ra": 353.77215,
-      "dec": -34.4659116667,
-      "discoveryDate": "2026-11-27T01:32:08.736Z",
-      "updatedAt": "2026-11-27T10:23:26.000Z",
       "topic": "alerts_transient"
     },
     "2026akva": {
