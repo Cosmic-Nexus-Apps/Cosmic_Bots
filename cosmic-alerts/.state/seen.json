@@ -634,17 +634,6 @@
       "updatedAt": "2026-12-21T16:51:17.000Z",
       "topic": "alerts_supernova"
     },
-    "2026alyq": {
-      "name": "2026alyq",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.45,
-      "ra": 136.6525331,
-      "dec": -12.9257298,
-      "discoveryDate": "2026-12-01T15:24:17.568Z",
-      "updatedAt": "2026-12-06T13:51:27.000Z",
-      "topic": "alerts_transient"
-    },
     "2026allu": {
       "name": "2026allu",
       "namePrefix": "AT",
