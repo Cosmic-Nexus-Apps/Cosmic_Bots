@@ -3119,6 +3119,39 @@
       "discoveryDate": "2026-12-19T13:28:01.000Z",
       "updatedAt": "2026-12-22T23:33:39.000Z",
       "topic": "alerts_transient"
+    },
+    "2026aocf": {
+      "name": "2026aocf",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 19.272,
+      "ra": 100.868465534,
+      "dec": 54.2873368185,
+      "discoveryDate": "2026-12-18T10:56:35.808Z",
+      "updatedAt": "2026-12-23T20:27:42.000Z",
+      "topic": "alerts_transient"
+    },
+    "2026angj": {
+      "name": "2026angj",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 19.587,
+      "ra": 159.770306525,
+      "dec": 39.6431333081,
+      "discoveryDate": "2026-12-13T14:47:06.720Z",
+      "updatedAt": "2026-12-23T20:25:55.000Z",
+      "topic": "alerts_transient"
+    },
+    "2026appy": {
+      "name": "2026appy",
+      "namePrefix": "AT",
+      "type": "",
+      "magnitude": 19.654,
+      "ra": 136.595402,
+      "dec": -0.221794,
+      "discoveryDate": "2026-12-05T11:38:49.000Z",
+      "updatedAt": "2026-12-23T19:05:12.000Z",
+      "topic": "alerts_transient"
     }
   },
   "alerted": [
@@ -4507,7 +4540,10 @@
     "2026aowf",
     "2026apno",
     "2026apnp",
-    "2026apoo"
+    "2026apoo",
+    "2026aocf",
+    "2026angj",
+    "2026appy"
   ],
   "processedTnsFiles": [
     "full:20261028",
@@ -4700,6 +4736,9 @@
     "hourly:20261223T00",
     "hourly:20261223T09",
     "hourly:20261223T08",
-    "hourly:20261223T07"
+    "hourly:20261223T07",
+    "hourly:20261223T21",
+    "hourly:20261223T20",
+    "hourly:20261223T19"
   ]
 }
