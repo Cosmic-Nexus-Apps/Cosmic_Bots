@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:52:02.411Z",
+  "generatedAt": "2026-12-23T17:44:56.391Z",
   "transients": [
     {
       "name": "2026alzj",
@@ -27,15 +27,6 @@
       "ra": 223.0966638,
       "dec": 17.1233005,
       "discoveryDate": "2026-12-14T15:07:37.920Z"
-    },
-    {
-      "name": "2026alrf",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 17.916,
-      "ra": 162.2266587,
-      "dec": 22.2679055,
-      "discoveryDate": "2026-12-02T14:14:57.408Z"
     },
     {
       "name": "2026anwx",
@@ -180,15 +171,6 @@
       "ra": 111.3358961,
       "dec": 19.176814,
       "discoveryDate": "2026-12-05T10:07:01.997Z"
-    },
-    {
-      "name": "2026alrz",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.248,
-      "ra": 139.7887475,
-      "dec": 41.8644004,
-      "discoveryDate": "2026-12-02T12:25:58.656Z"
     },
     {
       "name": "2026anoh",
@@ -560,15 +542,6 @@
       "discoveryDate": "2026-12-09T15:01:30.720Z"
     },
     {
-      "name": "2026alsb",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.195,
-      "ra": 210.51323,
-      "dec": 25.6506311,
-      "discoveryDate": "2026-12-02T15:07:05.952Z"
-    },
-    {
       "name": "2026anlr",
       "namePrefix": "AT",
       "type": "",
@@ -731,15 +704,6 @@
       "discoveryDate": "2026-12-15T06:15:57.312Z"
     },
     {
-      "name": "2026alrd",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.473,
-      "ra": 162.237499091,
-      "dec": 23.2009818182,
-      "discoveryDate": "2026-12-02T13:30:38.016Z"
-    },
-    {
       "name": "2026alxu",
       "namePrefix": "AT",
       "type": "",
@@ -846,15 +810,6 @@
       "ra": 223.0986431,
       "dec": 49.1617661,
       "discoveryDate": "2026-12-07T12:23:56.002Z"
-    },
-    {
-      "name": "2026alvd",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.66,
-      "ra": 29.420458,
-      "dec": 33.059046,
-      "discoveryDate": "2026-12-02T17:40:54.000Z"
     },
     {
       "name": "2026aoxu",

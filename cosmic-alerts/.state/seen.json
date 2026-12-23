@@ -40,28 +40,6 @@
     "2010 H4"
   ],
   "tns": {
-    "2026alrf": {
-      "name": "2026alrf",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 17.916,
-      "ra": 162.2266587,
-      "dec": 22.2679055,
-      "discoveryDate": "2026-12-02T14:14:57.408Z",
-      "updatedAt": "2026-12-06T04:25:17.000Z",
-      "topic": "alerts_supernova"
-    },
-    "2026alrd": {
-      "name": "2026alrd",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.473,
-      "ra": 162.237499091,
-      "dec": 23.2009818182,
-      "discoveryDate": "2026-12-02T13:30:38.016Z",
-      "updatedAt": "2026-12-02T23:51:24.000Z",
-      "topic": "alerts_transient"
-    },
     "2026alwo": {
       "name": "2026alwo",
       "namePrefix": "AT",
@@ -247,17 +225,6 @@
       "dec": -5.4103631098874,
       "discoveryDate": "2026-12-03T14:14:40.128Z",
       "updatedAt": "2026-12-15T20:35:18.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alvd": {
-      "name": "2026alvd",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.66,
-      "ra": 29.420458,
-      "dec": 33.059046,
-      "discoveryDate": "2026-12-02T17:40:54.000Z",
-      "updatedAt": "2026-12-07T08:45:42.000Z",
       "topic": "alerts_transient"
     },
     "2026alss": {
@@ -654,17 +621,6 @@
       "dec": 31.524972,
       "discoveryDate": "2026-12-05T15:35:18.528Z",
       "updatedAt": "2026-12-07T17:25:24.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alsb": {
-      "name": "2026alsb",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.195,
-      "ra": 210.51323,
-      "dec": 25.6506311,
-      "discoveryDate": "2026-12-02T15:07:05.952Z",
-      "updatedAt": "2026-12-07T17:07:06.000Z",
       "topic": "alerts_transient"
     },
     "2026amlm": {
@@ -2822,17 +2778,6 @@
       "discoveryDate": "2026-12-21T16:55:20.640Z",
       "updatedAt": "2026-12-21T18:27:20.000Z",
       "topic": "alerts_transient"
-    },
-    "2026alrz": {
-      "name": "2026alrz",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.248,
-      "ra": 139.7887475,
-      "dec": 41.8644004,
-      "discoveryDate": "2026-12-02T12:25:58.656Z",
-      "updatedAt": "2026-12-21T16:56:38.000Z",
-      "topic": "alerts_supernova"
     },
     "2026amsv": {
       "name": "2026amsv",
