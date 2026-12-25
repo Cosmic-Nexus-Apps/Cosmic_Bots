@@ -40,39 +40,6 @@
     "2010 H4"
   ],
   "tns": {
-    "2026alwo": {
-      "name": "2026alwo",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.5,
-      "ra": 342.1791262,
-      "dec": 27.5808134,
-      "discoveryDate": "2026-12-04T19:15:15.264Z",
-      "updatedAt": "2026-12-06T12:11:40.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alwm": {
-      "name": "2026alwm",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.59,
-      "ra": 331.96837625,
-      "dec": 40.44910875,
-      "discoveryDate": "2026-12-04T19:51:36.864Z",
-      "updatedAt": "2026-12-07T10:44:55.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alwl": {
-      "name": "2026alwl",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.45,
-      "ra": 4.5254118,
-      "dec": 18.1305099,
-      "discoveryDate": "2026-12-04T20:16:21.216Z",
-      "updatedAt": "2026-12-07T04:45:23.000Z",
-      "topic": "alerts_transient"
-    },
     "2026amha": {
       "name": "2026amha",
       "namePrefix": "AT",
