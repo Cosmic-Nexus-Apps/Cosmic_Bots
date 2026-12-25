@@ -73,28 +73,6 @@
       "updatedAt": "2026-12-07T04:45:23.000Z",
       "topic": "alerts_transient"
     },
-    "2026alwe": {
-      "name": "2026alwe",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.609,
-      "ra": 124.47122,
-      "dec": 63.086155,
-      "discoveryDate": "2026-12-04T12:05:36.096Z",
-      "updatedAt": "2026-12-04T17:00:35.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026alvx": {
-      "name": "2026alvx",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 18.888,
-      "ra": 128.013315,
-      "dec": 52.7877561,
-      "discoveryDate": "2026-12-04T10:49:09.984Z",
-      "updatedAt": "2026-12-07T08:21:50.000Z",
-      "topic": "alerts_supernova"
-    },
     "2026amha": {
       "name": "2026amha",
       "namePrefix": "AT",
@@ -1073,17 +1051,6 @@
       "discoveryDate": "2026-12-12T12:26:09.888Z",
       "updatedAt": "2026-12-15T11:41:35.000Z",
       "topic": "alerts_transient"
-    },
-    "2026alxc": {
-      "name": "2026alxc",
-      "namePrefix": "SN",
-      "type": "SN Ia-91bg-like",
-      "magnitude": 19.444,
-      "ra": 175.8703631,
-      "dec": 55.8299163,
-      "discoveryDate": "2026-12-04T13:35:21.408Z",
-      "updatedAt": "2026-12-15T09:07:24.000Z",
-      "topic": "alerts_supernova"
     },
     "2026angi": {
       "name": "2026angi",
