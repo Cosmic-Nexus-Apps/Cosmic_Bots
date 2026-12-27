@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:38:15.976Z",
+  "generatedAt": "2026-12-27T20:01:06.504Z",
   "transients": [
     {
       "name": "2026amms",
@@ -81,15 +81,6 @@
       "ra": 234.298705,
       "dec": 43.3038266667,
       "discoveryDate": "2026-12-21T15:29:26.016Z"
-    },
-    {
-      "name": "2026amfy",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 18.36,
-      "ra": 170.0306753,
-      "dec": -12.8312495,
-      "discoveryDate": "2026-12-06T17:34:20.352Z"
     },
     {
       "name": "2026amxl",
@@ -324,15 +315,6 @@
       "ra": 206.454667,
       "dec": -72.609861,
       "discoveryDate": "2026-12-25T19:30:23.328Z"
-    },
-    {
-      "name": "2026ammh",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 14.4,
-      "ra": 89.764542,
-      "dec": -41.267194,
-      "discoveryDate": "2026-12-06T18:28:38.496Z"
     },
     {
       "name": "2026amvi",
