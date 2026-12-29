@@ -701,17 +701,6 @@
       "updatedAt": "2026-12-24T10:00:13.000Z",
       "topic": "alerts_supernova"
     },
-    "2026anwy": {
-      "name": "2026anwy",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.093,
-      "ra": 136.815954286,
-      "dec": -67.30579,
-      "discoveryDate": "2026-12-08T06:29:30.336Z",
-      "updatedAt": "2026-12-17T14:41:02.000Z",
-      "topic": "alerts_transient"
-    },
     "2026anwx": {
       "name": "2026anwx",
       "namePrefix": "SN",
@@ -1591,17 +1580,6 @@
       "discoveryDate": "2026-12-21T16:55:20.640Z",
       "updatedAt": "2026-12-21T18:27:20.000Z",
       "topic": "alerts_transient"
-    },
-    "2026amsv": {
-      "name": "2026amsv",
-      "namePrefix": "SN",
-      "type": "SN Ia",
-      "magnitude": 19.504,
-      "ra": 20.370427700972,
-      "dec": 21.98917252263,
-      "discoveryDate": "2026-12-08T08:19:27.840Z",
-      "updatedAt": "2026-12-28T19:43:26.000Z",
-      "topic": "alerts_supernova"
     },
     "2026annr": {
       "name": "2026annr",
@@ -2890,17 +2868,6 @@
       "updatedAt": "2026-12-28T00:31:08.000Z",
       "topic": "alerts_transient"
     },
-    "2026amru": {
-      "name": "2026amru",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 17.4,
-      "ra": 194.456681,
-      "dec": -41.887993,
-      "discoveryDate": "2026-12-08T06:44:31.488Z",
-      "updatedAt": "2026-12-27T12:16:06.000Z",
-      "topic": "alerts_transient"
-    },
     "2026aqxr": {
       "name": "2026aqxr",
       "namePrefix": "AT",
@@ -3251,17 +3218,6 @@
       "dec": -30.832098024054,
       "discoveryDate": "2026-12-11T11:28:04.512Z",
       "updatedAt": "2026-12-28T19:51:09.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026amsx": {
-      "name": "2026amsx",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.531,
-      "ra": 111.41368092192,
-      "dec": 41.424922364834,
-      "discoveryDate": "2026-12-08T11:45:29.088Z",
-      "updatedAt": "2026-12-28T19:43:44.000Z",
       "topic": "alerts_transient"
     },
     "2026amsr": {
