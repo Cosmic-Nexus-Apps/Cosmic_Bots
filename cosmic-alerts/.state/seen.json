@@ -108,17 +108,6 @@
       "updatedAt": "2026-12-24T02:44:49.000Z",
       "topic": "alerts_transient"
     },
-    "2026amvz": {
-      "name": "2026amvz",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.136,
-      "ra": 215.385744,
-      "dec": 47.962672,
-      "discoveryDate": "2026-12-09T15:01:30.720Z",
-      "updatedAt": "2026-12-10T10:23:28.000Z",
-      "topic": "alerts_transient"
-    },
     "2026amvx": {
       "name": "2026amvx",
       "namePrefix": "SN",
@@ -129,28 +118,6 @@
       "discoveryDate": "2026-12-09T20:25:16.896Z",
       "updatedAt": "2026-12-28T19:47:22.000Z",
       "topic": "alerts_supernova"
-    },
-    "2026amvv": {
-      "name": "2026amvv",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.622,
-      "ra": 174.53413185526,
-      "dec": -2.4816630726866,
-      "discoveryDate": "2026-12-09T14:51:40.608Z",
-      "updatedAt": "2026-12-28T19:46:55.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026amvh": {
-      "name": "2026amvh",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.25,
-      "ra": 53.298458,
-      "dec": 32.043389,
-      "discoveryDate": "2026-12-09T16:10:50.016Z",
-      "updatedAt": "2026-12-19T01:33:18.000Z",
-      "topic": "alerts_transient"
     },
     "2026anjk": {
       "name": "2026anjk",
