@@ -2000,17 +2000,6 @@
       "updatedAt": "2026-12-26T11:50:34.000Z",
       "topic": "alerts_transient"
     },
-    "2026aqlr": {
-      "name": "2026aqlr",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.72,
-      "ra": 165.58723258767,
-      "dec": 41.610637043292,
-      "discoveryDate": "2026-12-10T21:30:14.400Z",
-      "updatedAt": "2026-12-28T20:56:23.000Z",
-      "topic": "alerts_transient"
-    },
     "2026aqlm": {
       "name": "2026aqlm",
       "namePrefix": "AT",
