@@ -64,28 +64,6 @@
       "updatedAt": "2026-12-10T17:57:53.000Z",
       "topic": "alerts_transient"
     },
-    "2026amwi": {
-      "name": "2026amwi",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 18.308,
-      "ra": 183.028596667,
-      "dec": -19.2321066667,
-      "discoveryDate": "2026-12-10T05:51:56.160Z",
-      "updatedAt": "2026-12-10T16:21:30.000Z",
-      "topic": "alerts_transient"
-    },
-    "2026amwc": {
-      "name": "2026amwc",
-      "namePrefix": "SN",
-      "type": "SN II",
-      "magnitude": 19.055,
-      "ra": 196.002818,
-      "dec": -11.489824,
-      "discoveryDate": "2026-12-10T05:57:39.168Z",
-      "updatedAt": "2026-12-15T17:15:09.000Z",
-      "topic": "alerts_supernova"
-    },
     "2026anjk": {
       "name": "2026anjk",
       "namePrefix": "AT",
