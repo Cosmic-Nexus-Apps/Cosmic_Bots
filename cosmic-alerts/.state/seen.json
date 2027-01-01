@@ -196,17 +196,6 @@
       "updatedAt": "2026-12-15T03:32:49.000Z",
       "topic": "alerts_transient"
     },
-    "2026anjx": {
-      "name": "2026anjx",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.652,
-      "ra": 13.770667,
-      "dec": -25.230444,
-      "discoveryDate": "2026-12-11T03:32:51.000Z",
-      "updatedAt": "2026-12-15T03:27:36.000Z",
-      "topic": "alerts_transient"
-    },
     "2026anjw": {
       "name": "2026anjw",
       "namePrefix": "AT",
