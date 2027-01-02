@@ -922,17 +922,6 @@
       "updatedAt": "2026-12-31T10:14:36.000Z",
       "topic": "alerts_transient"
     },
-    "2026amzv": {
-      "name": "2026amzv",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.32,
-      "ra": 191.577625,
-      "dec": -0.577472,
-      "discoveryDate": "2026-12-11T22:08:03.264Z",
-      "updatedAt": "2026-12-19T01:31:16.000Z",
-      "topic": "alerts_transient"
-    },
     "2026aocn": {
       "name": "2026aocn",
       "namePrefix": "AT",

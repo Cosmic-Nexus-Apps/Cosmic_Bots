@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:20:42.338Z",
+  "generatedAt": "2027-01-02T01:26:40.474Z",
   "transients": [
     {
       "name": "2026apxg",
@@ -1737,15 +1737,6 @@
       "ra": 345.0348046784,
       "dec": 13.022068501465,
       "discoveryDate": "2026-12-21T06:54:50.976Z"
-    },
-    {
-      "name": "2026amzv",
-      "namePrefix": "AT",
-      "type": "",
-      "magnitude": 19.32,
-      "ra": 191.577625,
-      "dec": -0.577472,
-      "discoveryDate": "2026-12-11T22:08:03.264Z"
     },
     {
       "name": "2026atxz",
